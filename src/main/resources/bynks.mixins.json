@@ -1,0 +1,2 @@
+{"required":true,"package":"de.bynks.mixin","compatibilityLevel":"JAVA_21",
+"client":["DropMixin","HeldItemMixin"],"injectors":{"defaultRequire":1}}
