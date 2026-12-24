@@ -1,3 +1,20 @@
-{"schemaVersion":1,"id":"bynks","version":"1.0.0","name":"Bynks Essentials","environment":"client",
-"entrypoints":{"client":["de.bynks.Bynks"]},"mixins":["bynks.mixins.json"],
-"depends":{"minecraft":"1.21.1<1.21.12""fabric-api":"*"}}
+{
+  "schemaVersion": 1,
+  "id": "nks",
+  "version": "1.0.0",
+  "name": "NKS Mod",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.bynks.Bynks"
+    ]
+  },
+  "mixins": [
+    "bynks.mixins.json"
+  ],
+  "depends": {
+    "minecraft": ">=1.21.1 <1.21.12",
+    "fabric-api": "*"
+  }
+}
+
